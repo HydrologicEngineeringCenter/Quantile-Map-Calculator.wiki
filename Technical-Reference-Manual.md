@@ -1,0 +1,1 @@
+This document describes the conceptual idea and mathematic basis for the AEP Grid generating compute. 
